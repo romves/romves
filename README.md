@@ -30,18 +30,18 @@ Sunday                   4375 commits        █░░░░░░░░░░�
 🕑︎ Time Zone: Asia/Jakarta
 
 💬 Programming Languages: 
-Other                    8 hrs 58 mins       ███████████████████░░░░░░   74.59 % 
-TypeScript               1 hr 51 mins        ████░░░░░░░░░░░░░░░░░░░░░   15.47 % 
-Markdown                 41 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.75 % 
-JSON                     12 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.69 % 
-Bash                     7 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.07 % 
+Other                    10 hrs 18 mins      ███████████████████░░░░░░   75.27 % 
+TypeScript               1 hr 51 mins        ███░░░░░░░░░░░░░░░░░░░░░░   13.59 % 
+Markdown                 58 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.16 % 
+JSON                     12 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.48 % 
+Bash                     10 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.23 % 
 
 🔥 Editors: 
-VS Code                  8 hrs 4 mins        █████████████████░░░░░░░░   67.17 % 
-Antigravity CLI          3 hrs 56 mins       ████████░░░░░░░░░░░░░░░░░   32.83 % 
+VS Code                  9 hrs 51 mins       ██████████████████░░░░░░░   72.03 % 
+Antigravity CLI          3 hrs 49 mins       ███████░░░░░░░░░░░░░░░░░░   27.97 % 
 
 💻 Operating System: 
-Mac                      12 hrs 1 min        █████████████████████████   100.00 % 
+Mac                      13 hrs 41 mins      █████████████████████████   100.00 % 
 ```
 
 **I Mostly Code in TypeScript** 
@@ -57,5 +57,5 @@ Astro                    2 repos             ░░░░░░░░░░░�
 
 
 
- Last Updated on 28/11/2026 19:55:39 UTC
+ Last Updated on 29/11/2026 06:13:03 UTC
 <!--END_SECTION:waka-->
