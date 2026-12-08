@@ -5,19 +5,19 @@
 </div>
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-3%2C947%20hrs%2023%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-3%2C947%20hrs%2040%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-314%20hrs%2051%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-315%20hrs%2032%20mins-blue?style=flat)
 
 ![Profile Views](http://img.shields.io/badge/Profile%20Views-0-blue?style=flat)
 
 📅 **I'm Most Productive on Monday** 
 
 ```text
-Monday                   30924 commits       █████░░░░░░░░░░░░░░░░░░░░   21.65 % 
+Monday                   30928 commits       █████░░░░░░░░░░░░░░░░░░░░   21.65 % 
 Tuesday                  26423 commits       █████░░░░░░░░░░░░░░░░░░░░   18.50 % 
 Wednesday                29440 commits       █████░░░░░░░░░░░░░░░░░░░░   20.61 % 
-Thursday                 24231 commits       ████░░░░░░░░░░░░░░░░░░░░░   16.96 % 
+Thursday                 24234 commits       ████░░░░░░░░░░░░░░░░░░░░░   16.96 % 
 Friday                   23341 commits       ████░░░░░░░░░░░░░░░░░░░░░   16.34 % 
 Saturday                 3998 commits        █░░░░░░░░░░░░░░░░░░░░░░░░   02.80 % 
 Sunday                   4501 commits        █░░░░░░░░░░░░░░░░░░░░░░░░   03.15 % 
@@ -30,18 +30,18 @@ Sunday                   4501 commits        █░░░░░░░░░░�
 🕑︎ Time Zone: Asia/Jakarta
 
 💬 Programming Languages: 
-Other                    3 hrs 26 mins       ██████████████████░░░░░░░   70.85 % 
-JavaScript               23 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   08.17 % 
-Bash                     20 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.97 % 
-TypeScript               20 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.90 % 
-XML                      11 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.79 % 
+Other                    1 hr 30 mins        ████████████░░░░░░░░░░░░░   47.25 % 
+Bash                     28 mins             ████░░░░░░░░░░░░░░░░░░░░░   14.86 % 
+TypeScript               28 mins             ████░░░░░░░░░░░░░░░░░░░░░   14.74 % 
+JavaScript               23 mins             ███░░░░░░░░░░░░░░░░░░░░░░   12.38 % 
+XML                      11 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.73 % 
 
 🔥 Editors: 
-VS Code                  4 hrs 19 mins       ██████████████████████░░░   89.08 % 
-Antigravity CLI          31 mins             ███░░░░░░░░░░░░░░░░░░░░░░   10.92 % 
+VS Code                  2 hrs 49 mins       ██████████████████████░░░   88.19 % 
+Antigravity CLI          22 mins             ███░░░░░░░░░░░░░░░░░░░░░░   11.81 % 
 
 💻 Operating System: 
-Mac                      4 hrs 51 mins       █████████████████████████   100.00 % 
+Mac                      3 hrs 12 mins       █████████████████████████   100.00 % 
 ```
 
 **I Mostly Code in TypeScript** 
@@ -57,5 +57,5 @@ Astro                    2 repos             ░░░░░░░░░░░�
 
 
 
- Last Updated on 07/12/2026 06:51:42 UTC
+ Last Updated on 08/12/2026 01:43:26 UTC
 <!--END_SECTION:waka-->
